@@ -11,8 +11,9 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
-## STEP-2:  Select the Sketch Plane
- Select the TOP (XY) Plane
+## STEP-2: 
+
+EX.No. 2.1 CREATE A 3D SOLID MODEL FROM ISOMETRIC DRAWING
 
 ## STEP-3: Create a Sketch 
 1.  Select Sketch > Rectangle > Center Rectangle.
@@ -105,6 +106,8 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 ![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
 
 Output:
+<img width="1011" height="716" alt="Screenshot 2026-11-30 161243" src="https://github.com/user-attachments/assets/a75ec5d5-6e52-4014-82e1-1ce1aa0ab371" />
+<img width="813" height="638" alt="Screenshot 2026-11-30 160912" src="https://github.com/user-attachments/assets/aec1c0f5-4dc8-4049-b882-dc2571c51784" />
 
 ## RESULT: 
 Thus, the 3D model is created from given isometric drawing.
